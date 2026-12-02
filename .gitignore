@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large video files (too large for GitHub)
+*.mp4
+*.mov
+*.avi
+
+# Temporary files
+*.tmp
+*.bak
