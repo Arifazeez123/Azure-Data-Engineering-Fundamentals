@@ -196,18 +196,6 @@ azure-data-engineering-practicals/
 
 ---
 
-## 10. ⚠️ Limitations, Quality Control & Future Learning Objectives
-
-### Limitations & Quality Control Notes
-- **Standalone Demonstrations:** These practicals are independent learning labs, not a single unified production pipeline.
-- **Excluded Files:** Duplicate copies (`- Copy.png`, cross-folder duplicates), blank/empty portal captures, non-Azure browser tabs (`jsonviewer.stack.hu`), study note slides (CSV vs. Avro comparisons), and large `.mp4` screen recordings were excluded from this repository.
-- **⚠️ Sensitive Information Review (Action Recommended Before Public Push):**
-  - **No passwords, access keys, SAS tokens, or connection strings** are exposed in any included screenshot.
-  - However, **Azure Subscription IDs**, **Directory/Tenant IDs**, **Billing Account IDs**, and **email addresses** (`arifazeez819@gmail.com` and two guest emails in IAM role assignment screens) appear in portal headers, URLs, and IAM blades—especially in:
-    - [`01-azure-account-and-iam/account-overview/`](01-azure-account-and-iam/account-overview/)
-    - [`01-azure-account-and-iam/role-assignments/`](01-azure-account-and-iam/role-assignments/) (shows guest user emails and object IDs)
-    - [`01-azure-account-and-iam/storage-and-data-factory/08-adf-overview-launch-studio.png`](01-azure-account-and-iam/storage-and-data-factory/08-adf-overview-launch-studio.png)
-  - Review and blur email addresses/GUIDs in those IAM/overview screenshots if publishing to a public repository.
 
 ### Future Learning Objectives
 - [ ] Complete end-to-end **SQL-to-Blob incremental Copy pipeline** integrating `Lookup` → `Copy Data` → `Stored Procedure` (`write_watermarktable`).
